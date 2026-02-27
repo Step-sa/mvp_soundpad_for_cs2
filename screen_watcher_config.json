@@ -1,0 +1,25 @@
+{
+  "watch_area": [
+    853,
+    436,
+    135,
+    40
+  ],
+  "rules": [
+    {
+      "text": "mvp",
+      "key_to_press": "shift+]",
+      "enabled": true,
+      "last_trigger_time": 1772177662.969144,
+      "cooldown": 2.0
+    },
+    {
+      "text": "Player2",
+      "key_to_press": "f2",
+      "enabled": true,
+      "last_trigger_time": 0,
+      "cooldown": 2.0
+    }
+  ],
+  "check_interval": 0.5
+}
